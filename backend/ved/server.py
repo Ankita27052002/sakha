@@ -89,7 +89,7 @@ async def _serve(ws: WebSocket) -> None:
             continue
 
         if isinstance(msg, protocol.UserText):
-            # Step 1 placeholder: the persona agent + LLM replace this in step 2.
+            # Placeholder until the persona agent answers.
             await _send(
                 ws,
                 protocol.reply_chunk(

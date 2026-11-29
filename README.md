@@ -6,7 +6,7 @@ Ved lives on your desktop, greets you when your laptop starts, and helps you pla
 sessions, follow your schedule and stay on track, by voice. Local-first: your data stays on
 your machine, and you bring your own LLM API key.
 
-> Status: early development (step 1 of the MVP: app skeleton).
+> Status: early development.
 
 ## Architecture
 
