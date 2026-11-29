@@ -20,7 +20,7 @@ function rendererOrigins(): string[] {
 }
 
 function backendDir(): string {
-  // In dev, app.getAppPath() is <repo>/app. Packaging (step 8) will ship a bundled backend.
+  // In dev, app.getAppPath() is <repo>/app.
   return resolve(app.getAppPath(), '..', 'backend');
 }
 
