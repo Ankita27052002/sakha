@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' ws://127.0.0.1:* ws://localhost:*"
+    />
+    <title>Ved</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="titlebar">
+        <span class="name">Ved</span>
+        <span id="status" data-state="connecting">connecting…</span>
+        <button id="close" type="button" aria-label="Close Ved">×</button>
+      </header>
+      <main id="messages" aria-live="polite"></main>
+      <form id="chat-form" autocomplete="off">
+        <input id="chat-input" type="text" maxlength="4000" placeholder="Waiting for Ved…" />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
