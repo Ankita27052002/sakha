@@ -4,8 +4,10 @@ from __future__ import annotations
 
 import logging
 import sys
+from pathlib import Path
 
 import uvicorn
+from dotenv import load_dotenv
 
 from .config import HOST, ConfigError, Settings
 from .server import create_app
@@ -15,6 +17,8 @@ def main() -> None:
     logging.basicConfig(
         level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s"
     )
+    # Developer keys only: <repo>/.env (git-ignored). Users' keys live in the OS keychain.
+    load_dotenv(Path(__file__).resolve().parents[2] / ".env")
     try:
         settings = Settings.from_env()
     except ConfigError as e:
