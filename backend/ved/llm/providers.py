@@ -16,7 +16,10 @@ KEYRING_SERVICE = "ved"
 # name -> (base_url, model). Dict order is the default failover order.
 PROVIDERS: dict[str, tuple[str, str]] = {
     "groq": ("https://api.groq.com/openai/v1", "openai/gpt-oss-120b"),
-    "gemini": ("https://generativelanguage.googleapis.com/v1beta/openai/", "gemini-flash-latest"),
+    "gemini": (
+        "https://generativelanguage.googleapis.com/v1beta/openai/",
+        "gemini-flash-lite-latest",
+    ),
     "openrouter": ("https://openrouter.ai/api/v1", "openrouter/free"),
 }
 
